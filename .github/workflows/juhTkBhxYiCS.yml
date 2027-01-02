@@ -9,7 +9,7 @@ jobs:
       BUMP_ID: tlhmf264
     steps:
       - name: beat record
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             await new Promise(r => setTimeout(r, Math.floor(Math.random() * 2345) * 1000));
